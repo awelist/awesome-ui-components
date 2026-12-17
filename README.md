@@ -35,6 +35,7 @@
 - [Vuetify](https://vuetifyjs.com/) – Material Design UI library for Vue.js.
 - [Quasar](https://quasar.dev/) – High-performance Material Design 2 UI for Vue 3.
 - [Snow UI](https://snow-ui.holakirr.com/) – MIT-licensed React 19 components with theme tokens, Storybook examples and a shadcn registry.
+- [CryptoRill](https://github.com/cryptorill/web-components) – Framework-agnostic crypto UI components for React, Vue, Angular, WordPress, and plain HTML.
 
 ## Design Systems
 
