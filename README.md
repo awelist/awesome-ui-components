@@ -34,6 +34,7 @@
 - [Tailwind UI](https://tailwindui.com/) – Official UI components built with Tailwind CSS (paid).
 - [Vuetify](https://vuetifyjs.com/) – Material Design UI library for Vue.js.
 - [Quasar](https://quasar.dev/) – High-performance Material Design 2 UI for Vue 3.
+- [CryptoRill](https://github.com/cryptorill/web-components) – Framework-agnostic crypto UI components for React, Vue, Angular, WordPress, and plain HTML.
 
 ## Design Systems
 
