@@ -56,6 +56,8 @@
 
 ## Animation & Motion
 
+- [Dinggao UI](https://github.com/VaneAi888/dinggao-ui) - Designer-curated, zero-dependency single-file HTML/WebGL2/Canvas 60fps micro-interactions and Liquid Glass components (MIT open-source starter pack + live workbench & MCP at [dinggao.design](https://dinggao.design)).
+
 - [flexdots](https://www.flexdots.com/) – Free copy-paste animated UI components, SVG icons, illustrations, and website sections for HTML/CSS/JS, React, Vue, React Native, and Flutter (MIT).
 - [Framer Motion](https://www.framer.com/motion/) – An animation library for React components.
 - [React Spring](https://react-spring.dev/) – A spring-physics-based animation library for React.
