@@ -31,6 +31,7 @@
 - [Chakra UI](https://chakra-ui.com/) – Simple, modular, accessible React components.
 - [Ant Design](https://ant.design/) – A comprehensive enterprise-level UI design language and React component library.
 - [Bootstrap](https://getbootstrap.com/) – The world’s most popular framework for building responsive, mobile-first websites.
+- [Gelatin UI](https://gelatinui.com/) – React components and blocks with interactive previews and editable source installed through shadcn.
 - [Tailwind UI](https://tailwindui.com/) – Official UI components built with Tailwind CSS (paid).
 - [Vuetify](https://vuetifyjs.com/) – Material Design UI library for Vue.js.
 - [Quasar](https://quasar.dev/) – High-performance Material Design 2 UI for Vue 3.
