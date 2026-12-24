@@ -34,6 +34,7 @@
 - [Tailwind UI](https://tailwindui.com/) – Official UI components built with Tailwind CSS (paid).
 - [Vuetify](https://vuetifyjs.com/) – Material Design UI library for Vue.js.
 - [Quasar](https://quasar.dev/) – High-performance Material Design 2 UI for Vue 3.
+- [HeroUI Editor](https://heroui-editor.tszones.com/) – MIT-licensed rich text block editor for React 19 built on Lexical, with toolbars, menus and dialogs made of HeroUI v3 components.
 
 ## Design Systems
 
