@@ -56,7 +56,7 @@
 
 ## Animation & Motion
 
-- [flexdots](https://www.flexdots.com/) – Free copy-paste animated UI components, SVG icons, illustrations, and website sections for HTML/CSS/JS, React, Vue, React Native, and Flutter (MIT).
+- [flexdots](https://www.flexdots.com/) – Free copy-paste animated UI components, backgrounds, SVG icons, and website templates for React, Vue, React Native, and Flutter (MIT).
 - [Framer Motion](https://www.framer.com/motion/) – An animation library for React components.
 - [React Spring](https://react-spring.dev/) – A spring-physics-based animation library for React.
 - [Lottie](https://airbnb.io/lottie/#/) – Render After Effects animations natively on the web and mobile.
