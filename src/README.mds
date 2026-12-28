@@ -1,41 +1,92 @@
-doc "Awesome Name" {
+doc "Awesome UI Components" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of awesome UI component libraries, frameworks, kits, and resources for building beautiful, reusable user interfaces.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Component Libraries" {
+    | - [Radix UI](https://www.radix-ui.com/) – Unstyled, accessible components for building high-quality design systems and web apps.
+    | - [ShadCN UI](https://ui.shadcn.dev/) – Beautifully styled components built with Radix and Tailwind CSS.
+    | - [Material UI (MUI)](https://mui.com/) – React components that implement Google's Material Design.
+    | - [Chakra UI](https://chakra-ui.com/) – Simple, modular, accessible React components.
+    | - [Ant Design](https://ant.design/) – A comprehensive enterprise-level UI design language and React component library.
+    | - [Bootstrap](https://getbootstrap.com/) – The world’s most popular framework for building responsive, mobile-first websites.
+    | - [Tailwind UI](https://tailwindui.com/) – Official UI components built with Tailwind CSS (paid).
+    | - [Vuetify](https://vuetifyjs.com/) – Material Design UI library for Vue.js.
+    | - [Quasar](https://quasar.dev/) – High-performance Material Design 2 UI for Vue 3.
+    | - [Snow UI](https://snow-ui.holakirr.com/) – MIT-licensed React 19 components with theme tokens, Storybook examples and a shadcn registry.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Design Systems" {
+    | - [Carbon Design System](https://carbondesignsystem.com/) – IBM’s open-source design system.
+    | - [Fluent UI](https://developer.microsoft.com/en-us/fluentui) – Microsoft’s official UI framework for building web apps.
+    | - [Shopify Polaris](https://polaris.shopify.com/) – Shopify's design system for internal and external apps.
+    | - [Lightning Design System](https://www.lightningdesignsystem.com/) – Salesforce’s UI framework and design system.
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Headless UI" {
+    | - [Headless UI](https://headlessui.com/) – Completely unstyled, fully accessible UI components (by Tailwind Labs).
+    | - [Ark UI](https://ark-ui.com/) – A headless library built on top of state machines, accessible by default.
+    | - [React Aria](https://react-spectrum.adobe.com/react-aria/) – Adobe’s set of accessible UI primitives for building design systems.
+  }
+
+  section "Accessibility-Focused Components" {
+    | - [Reach UI](https://reach.tech/) – Accessible UI primitives for React.
+    | - [React A11y Dialog](https://github.com/KittyGiraudel/react-a11y-dialog) – A React component wrapping the a11y-dialog library.
+    | - [Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/standards-guidelines/aria/) – Guidelines and best practices for accessibility.
+  }
+
+  section "Animation & Motion" {
+    | - [flexdots](https://www.flexdots.com/) – Free copy-paste animated UI components, SVG icons, illustrations, and website sections for HTML/CSS/JS, React, Vue, React Native, and Flutter (MIT).
+    | - [Framer Motion](https://www.framer.com/motion/) – An animation library for React components.
+    | - [React Spring](https://react-spring.dev/) – A spring-physics-based animation library for React.
+    | - [Lottie](https://airbnb.io/lottie/#/) – Render After Effects animations natively on the web and mobile.
+    | - [svg-loaders-react](https://github.com/ajwann/svg-loaders-react) – Zero-dependency React components for Sam Herbert's SVG Loaders (12 animated SVG spinners).
+  }
+
+  section "Icon Sets" {
+    | - [Lucide](https://lucide.dev/) – Beautiful & consistent icon toolkit (a fork of Feather icons).
+    | - [Heroicons](https://heroicons.com/) – Hand-crafted icons by the creators of Tailwind CSS.
+    | - [Font Awesome](https://fontawesome.com/) – The web’s most popular icon set and toolkit.
+    | - [Remix Icon](https://remixicon.com/) – Open-source set of carefully crafted system icons.
+    | - [Tabler Icons](https://tabler.io/icons) – A set of over 4,000 customizable SVG icons.
+  }
+
+  section "Themes & Skins" {
+    | - [DaisyUI](https://daisyui.com/) – Tailwind CSS component library with theming support.
+    | - [Theme UI](https://theme-ui.com/) – Build consistent, themeable React apps based on design constraints.
+    | - [Styled System](https://styled-system.com/) – Style props for rapid UI development.
+  }
+
+  section "Component Showcases & Tools" {
+    | - [Storybook](https://storybook.js.org/) – Develop, test, and document UI components in isolation.
+    | - [Bit](https://bit.dev/) – Build and share reusable components across projects.
+    | - [Backlight](https://backlight.dev/) – Design system platform for documenting and collaborating on UI components.
+    | - [React Styleguidist](https://react-styleguidist.js.org/) – Isolated React component development environment.
+  }
+
+  section "Articles & Guides" {
+    | - [Building Accessible React Components](https://www.smashingmagazine.com/2021/03/building-accessible-react-components/) – Smashing Magazine.
+    | - [Component Design Patterns](https://www.patterns.dev/) – Learn advanced patterns for reusable components.
+    | - [How to Choose a Component Library](https://blog.bitsrc.io/how-to-choose-the-best-react-component-library-441e5b4a396a)
+  }
+
+  section "Related Lists" {
+    | - [Awesome Design](https://github.com/brandonhimpfen/awesome-design)
+    | - [Awesome Tailwind CSS](https://github.com/brandonhimpfen/awesome-tailwind-css)
+    | - [Awesome Icons](https://github.com/brandonhimpfen/awesome-icons)
+    | - [Awesome UX](https://github.com/brandonhimpfen/awesome-ux)
+    | - [Awesome Figma](https://github.com/brandonhimpfen/awesome-figma)
   }
 
   section "Contribute" {
@@ -45,17 +96,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
