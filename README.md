@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of awesome UI component libraries, frameworks, kits, and resources for building beautiful, reusable user interfaces.
 
@@ -33,7 +33,8 @@
 - [Vuetify](https://vuetifyjs.com/) – Material Design UI library for Vue.js.
 - [Quasar](https://quasar.dev/) – High-performance Material Design 2 UI for Vue 3.
 - [Snow UI](https://snow-ui.holakirr.com/) – MIT-licensed React 19 components with theme tokens, Storybook examples and a shadcn registry.
-- [Gelatin UI](https://gelatinui.com/) - React component and block registry with editable source code, interactive previews, shadcn CLI installation, Tailwind CSS 4 support, and an MCP server. Offers free components under MIT with Commons Clause terms and additional paid Pro items.
+- [Gelatin UI](https://gelatinui.com/) – React component and block registry with editable source code, interactive previews, shadcn CLI installation, Tailwind CSS 4 support, and an MCP server.
+- [Penglet](https://penglet.jpeng.work) – Collection of 129 standalone, zero-dependency Shadow DOM Web Components with source code and interactive previews.
 
 ## Design Systems
 
@@ -91,11 +92,11 @@
 
 ## Related Lists
 
-- [Awesome Design](https://github.com/brandonhimpfen/awesome-design)
-- [Awesome Tailwind CSS](https://github.com/brandonhimpfen/awesome-tailwind-css)
-- [Awesome Icons](https://github.com/brandonhimpfen/awesome-icons)
-- [Awesome UX](https://github.com/brandonhimpfen/awesome-ux)
-- [Awesome Figma](https://github.com/brandonhimpfen/awesome-figma)
+- [Awesome Design](https://github.com/awelist/awesome-design)
+- [Awesome Tailwind CSS](https://github.com/awelist/awesome-tailwind-css)
+- [Awesome Icons](https://github.com/awelist/awesome-icons)
+- [Awesome UX](https://github.com/awelist/awesome-ux)
+- [Awesome Figma](https://github.com/awelist/awesome-figma)
 
 ## Contribute
 
