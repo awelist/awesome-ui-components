@@ -33,6 +33,7 @@
 - [Vuetify](https://vuetifyjs.com/) – Material Design UI library for Vue.js.
 - [Quasar](https://quasar.dev/) – High-performance Material Design 2 UI for Vue 3.
 - [Snow UI](https://snow-ui.holakirr.com/) – MIT-licensed React 19 components with theme tokens, Storybook examples and a shadcn registry.
+- [Gelatin UI](https://gelatinui.com/) - React component and block registry with editable source code, interactive previews, shadcn CLI installation, Tailwind CSS 4 support, and an MCP server. Offers free components under MIT with Commons Clause terms and additional paid Pro items.
 
 ## Design Systems
 
